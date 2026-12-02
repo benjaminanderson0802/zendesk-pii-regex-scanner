@@ -1,0 +1,51 @@
+{
+  "name": "zendesk-pii-regex-scanner",
+  "version": "1.0.0",
+  "description": "Zero-dependency PII scanner & deterministic redactor for Zendesk support tickets with real Luhn Mod-10 PAN, ISO 7064 Mod-97 IBAN, SSN, and EU VAT validation.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "zendesk-pii-scanner": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "zendesk",
+    "pii-redaction",
+    "gdpr",
+    "luhn",
+    "iban",
+    "mod97",
+    "eu-vat",
+    "ssn",
+    "security",
+    "nodejs"
+  ],
+  "author": "Anderson Education LLC",
+  "license": "MIT",
+  "homepage": "https://plugins.andersonfactory.com/pii-redaction-tester/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benjaminanderson0802/zendesk-pii-regex-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benjaminanderson0802/zendesk-pii-regex-scanner/issues"
+  }
+}
